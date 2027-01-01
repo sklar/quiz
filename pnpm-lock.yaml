@@ -51,8 +51,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
       rxjs:
         specifier: 7.8.2
         version: 7.8.2
@@ -79,8 +79,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
       preact:
         specifier: 10.29.8
         version: 10.29.8
@@ -101,8 +101,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
     devDependencies:
       '@builder.io/qwik-city':
         specifier: 1.20.5
@@ -117,8 +117,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -145,8 +145,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
       solid-js:
         specifier: 1.9.21
         version: 1.9.21
@@ -164,8 +164,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
         specifier: 7.4.0
@@ -189,8 +189,8 @@ importers:
         specifier: 1.7.23
         version: 1.7.23
       party-js:
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 3.0.0
+        version: 3.0.0
       vue:
         specifier: 3.5.49
         version: 3.5.49(typescript@5.9.3)
@@ -3883,8 +3883,8 @@ packages:
     resolution: {integrity: sha512-CiyeOxFT/JZyN5m0z9PfXw4SCBJ6Sygz1Dpl0wqjlhDEGGBP1GnsUVEL0p63hoG1fcj3fHynXi9NYO4nWOL+qQ==}
     engines: {node: '>= 0.8'}
 
-  party-js@2.2.0:
-    resolution: {integrity: sha512-50hGuALCpvDTrQLPQ1fgUgxKIWAH28ShVkmeK/3zhO0YJyCqkhrZhQEkWPxDYLvbFJ7YAXyROmFEu35gKpZLtQ==}
+  party-js@3.0.0:
+    resolution: {integrity: sha512-kCfF4eqiOoX7HRWlHIEVJVEqzGbKM/94cvsFo0vHr4PYffNduWcHi6BI21PQ9Smpp5McJDtApxDHj8Uz1TIUCw==}
 
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
@@ -9117,7 +9117,7 @@ snapshots:
 
   parseurl@1.3.3: {}
 
-  party-js@2.2.0: {}
+  party-js@3.0.0: {}
 
   path-browserify@1.0.1: {}
 

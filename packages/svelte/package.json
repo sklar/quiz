@@ -15,7 +15,7 @@
 	},
 	"dependencies": {
 		"open-props": "1.7.23",
-		"party-js": "2.2.0"
+		"party-js": "3.0.0"
 	},
 	"devDependencies": {
 		"@sveltejs/vite-plugin-svelte": "7.4.0",
